@@ -1,0 +1,13 @@
+package ui
+version    = 0.0.1
+authors    = "Stefan Höck"
+depends    = base    >= 0.6.0
+           , cyby-css
+
+brief      = "Experimenting with interactive UIs in Idris"
+
+sourcedir  = "src"
+
+main       = Main
+
+executable = "ui"
