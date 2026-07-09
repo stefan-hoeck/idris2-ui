@@ -1,6 +1,7 @@
 module Main
 
-%default total
+import App
 
+covering
 main : IO ()
-main = putStrLn "TODO"
+main = app
